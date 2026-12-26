@@ -21,6 +21,7 @@ Humlang is made to be very readable even by a rookie programmer. Instead of abst
 ## Project Structure:
 Humlang files are in project format or single .huml file:
 
+``` 
 humlProject
 ├── build
 │   └── humlProject
@@ -34,7 +35,7 @@ humlProject
 ~/.huml-session (C:\Users\User\AppData\.huml-session on Windows)
 │
 └── captcha-session
-
+``` 
 
 config.humlc is like a manifest file and it is written in Humlang too.
 ## Keywords
@@ -133,3 +134,4 @@ Compiler converts Humlang code to C and compiles it with gcc to a binary.
 **Type Checker:** Validates types, inheritance, and interfaces.
 **C Code Generator:** Translates AST into C code.
 **GCC:** Compile C code to binary.
+
