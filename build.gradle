@@ -9,6 +9,8 @@
 plugins {
     // Apply the java plugin to add support for Java
     id 'java'
+    
+    id 'antlr'
 
     // Apply the application plugin to add support for building a CLI application
     id 'application'
@@ -24,6 +26,8 @@ dependencies {
     // This dependency is used by the application.
     implementation 'com.google.guava:guava:28.0-jre'
 
+    antlr 'org.antlr:antlr4:4.13.1'
+    implementation 'org.antlr:antlr4-runtime:4.13.1'
     // Use JUnit test framework
     testImplementation 'junit:junit:4.12'
 }
